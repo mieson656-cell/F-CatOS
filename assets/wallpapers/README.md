@@ -1,19 +1,26 @@
 # Cat photo wallpapers
 
-Initial photo sources for preview and user-selected wallpaper downloads.
+Real cat photography for the F-CatOS desktop.
 
-Use provider download pages rather than hotlinking image transformations where possible. Before bundling any photograph in an ISO, verify its current license and attribution requirements.
+## Wallpaper 01 — Ginger portrait
 
-Suggested starting galleries:
-- Unsplash cats: https://unsplash.com/s/photos/cat
-- Pexels cats: https://www.pexels.com/search/cats/
-- Wikimedia Commons cats (check each file's license): https://commons.wikimedia.org/wiki/Category:Cats
+![Ginger tabby cat](https://images.unsplash.com/photo-1609991425222-764a0635caad?auto=format&fit=crop&fm=jpg&w=2560&q=90)
 
-Recommended collection:
-- A close-up portrait of a ginger cat.
-- A black cat on a dark neutral background.
-- A white cat in soft daylight.
-- A tabby cat sitting in a garden.
-- A sleeping kitten on a warm blanket.
+- Photographer: Maxwell Ingham
+- Source: [Unsplash photo page](https://unsplash.com/pt-br/fotografias/gato-tabby-laranja-com-fundo-preto-rVWDnS9KX5E)
+- Preview: direct image URL above
+- License: Unsplash License. Review the current terms before bundling this photograph in an ISO.
 
-The default desktop should use a high-resolution real cat photograph, with a darkened variant for readability. Do not include AI-generated furry characters or copyrighted artwork without permission.
+## More cat photo sources
+
+- [Unsplash cats](https://unsplash.com/s/photos/cat)
+- [Pexels cats](https://www.pexels.com/search/cats/)
+- [Wikimedia Commons cats](https://commons.wikimedia.org/wiki/Category:Cats) — check each file's individual license.
+
+## Wallpaper requirements
+
+- Use real domestic-cat photographs, not furry character artwork.
+- Prefer 2560×1440 or higher for desktop backgrounds.
+- Keep a darker crop/overlay variant so desktop icons and panels remain readable.
+- Record photographer, source URL and license for every bundled image.
+- Do not relicense third-party photographs as F-CatOS assets.
