@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">F-CatOS cat logo</title><desc id="desc">Minimal cat face inside a rounded dark square.</desc>
+<rect width="512" height="512" rx="112" fill="#20242d"/>
+<path d="M104 211 92 91q-2-22 19-10l112 77q33-9 66 0l112-77q21-12 19 10l-12 120q18 37 18 81c0 103-77 164-194 164S38 395 38 292c0-31 22-62 66-81Z" fill="#f4a261"/>
+<path d="M128 255q42-42 84 0-42 50-84 0Zm172 0q42-42 84 0-42 50-84 0Z" fill="#20242d"/>
+<path d="M235 318q21-20 42 0l-21 22Z" fill="#20242d"/>
+<path d="M256 340q-12 34-48 34m48-34q12 34 48 34" fill="none" stroke="#20242d" stroke-width="10" stroke-linecap="round"/>
+<path d="M108 317 45 302m68 39-62 12m353-36 63-15m-68 54 62 12" stroke="#20242d" stroke-width="8" stroke-linecap="round"/>
+</svg>
