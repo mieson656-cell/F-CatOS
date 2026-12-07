@@ -1,37 +1,44 @@
 # F-CatOS
 
-**Favorite-Cat Operating System** — a cat-themed Linux distribution project.
+**Favorite-Cat Operating System** — кошачий Linux-дистрибутив на основе открытых технологий.
 
 > Powered by Linux. Inspired by Cats.
 
-F-CatOS is an independent community remix project intended to build on the open-source work of FurrOS while replacing its original visual identity with a cat-focused design.
+[English](README.en.md) · [Polski](README.pl.md) · [Español](README.es.md)
 
-## Visual direction
+![F-CatOS logo](assets/f-catos-logo.svg)
 
-- Real cat photography for wallpapers and welcome screens.
-- A clean, modern desktop theme with warm cream, charcoal and muted orange accents.
-- Cat-inspired logo and icons; no furry character branding.
-- Keep the desktop usable and uncluttered: cat imagery is part of the identity, not a replacement for usability.
+## Идея
 
-## Current status
+F-CatOS — самостоятельный проект ремикса Linux, который использует открытые наработки FurrOS, но получает собственный бренд и оформление с настоящими котами.
 
-This repository is the F-CatOS identity and customization starter. It is **not yet a bootable ISO** and does not yet contain the FurrOS source tree.
+- Настоящие фотографии кошек вместо персонажного арта.
+- Аккуратная тема: тёмно-синий, кремовый и приглушённый бирюзовый.
+- Собственный логотип, иконки, обои и приветственный экран.
+- Никакой фурри-тематики.
+- Сохранение авторства, лицензий и уведомлений исходных проектов.
 
-The upstream FurrOS repository must be forked/imported before distro build scripts, installer branding, boot splash, packages and system defaults can be safely modified.
+## Состояние проекта
 
-## Assets
+Сейчас репозиторий содержит фирменные материалы и документацию F-CatOS. **Это ещё не готовый загрузочный ISO и пока не полный импорт исходников FurrOS.**
 
-- `assets/f-catos-logo.svg` — original vector mark.
-- `assets/wallpapers/README.md` — initial photo wallpaper sources and licensing notes.
+Upstream FurrOS временно приостановил публикацию ISO и отдельно проверяет лицензии исходников, ядра, шрифтов и графики. Поэтому мы не копируем вслепую чужие обои, логотипы или арт. См. [план импорта](UPSTREAM_IMPORT.md).
 
-## Attribution and licensing
+## Материалы
 
-F-CatOS branding assets created in this repository are provided under CC0-1.0 unless a file says otherwise. Upstream FurrOS code and third-party assets retain their original licenses. Cat photographs remain subject to the license and terms of their respective providers; do not redistribute downloaded originals without checking those terms.
+- [Логотип SVG](assets/f-catos-logo.svg)
+- [Фотографии котов и источники](assets/wallpapers/README.md)
+- [План импорта исходников](UPSTREAM_IMPORT.md)
 
-## Planned work
+## Лицензии
 
-- [ ] Import the upstream FurrOS source and preserve required notices.
-- [ ] Replace distro name, logos, artwork and default wallpapers.
-- [ ] Rebrand boot splash, installer and welcome experience.
-- [ ] Add cat-themed desktop presets for supported environments.
-- [ ] Build and test an ISO in a clean VM.
+Новые материалы брендинга F-CatOS в этом репозитории распространяются под CC0-1.0, если рядом с файлом не указано иное. Исходный код и сторонние материалы сохраняют собственные лицензии. Перед включением фотографии в ISO проверяйте лицензию конкретного файла.
+
+## План
+
+- [x] Создать собственную идентичность и логотип.
+- [x] Добавить языковые версии README.
+- [ ] Импортировать исходный код upstream с сохранением истории и лицензий.
+- [ ] Заменить брендинг в установщике, загрузчике и пакетах.
+- [ ] Подготовить кошачьи темы и обои для поддерживаемых окружений.
+- [ ] Собрать и проверить ISO в виртуальной машине.
