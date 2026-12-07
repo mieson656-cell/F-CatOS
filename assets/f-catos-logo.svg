@@ -1,9 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
-<title id="title">F-CatOS cat logo</title><desc id="desc">Minimal cat face inside a rounded dark square.</desc>
-<rect width="512" height="512" rx="112" fill="#20242d"/>
-<path d="M104 211 92 91q-2-22 19-10l112 77q33-9 66 0l112-77q21-12 19 10l-12 120q18 37 18 81c0 103-77 164-194 164S38 395 38 292c0-31 22-62 66-81Z" fill="#f4a261"/>
-<path d="M128 255q42-42 84 0-42 50-84 0Zm172 0q42-42 84 0-42 50-84 0Z" fill="#20242d"/>
-<path d="M235 318q21-20 42 0l-21 22Z" fill="#20242d"/>
-<path d="M256 340q-12 34-48 34m48-34q12 34 48 34" fill="none" stroke="#20242d" stroke-width="10" stroke-linecap="round"/>
-<path d="M108 317 45 302m68 39-62 12m353-36 63-15m-68 54 62 12" stroke="#20242d" stroke-width="8" stroke-linecap="round"/>
+<title id="title">F-CatOS</title>
+<desc id="desc">Elegant cream cat silhouette with teal eyes on a midnight-blue medallion.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#27364a"/><stop offset="1" stop-color="#101923"/></linearGradient>
+  <linearGradient id="fur" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#fff3dc"/><stop offset="1" stop-color="#e6cba7"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect x="12" y="12" width="488" height="488" rx="142" fill="#0b111a" opacity=".45" filter="url(#shadow)"/>
+<rect x="16" y="16" width="480" height="480" rx="132" fill="url(#bg)"/>
+<circle cx="256" cy="252" r="184" fill="none" stroke="#91b8b1" stroke-opacity=".2" stroke-width="3"/>
+<path d="M112 211 104 102q-2-28 22-12l93 66q37-12 74 0l93-66q24-16 22 12l-8 109q23 39 23 82c0 102-73 164-167 164S89 403 89 293c0-31 8-58 23-82Z" fill="url(#fur)"/>
+<path d="M139 254q39-42 78 0-39 48-78 0Zm156 0q39-42 78 0-39 48-78 0Z" fill="#193b43"/>
+<ellipse cx="178" cy="253" rx="8" ry="15" fill="#9bd4c8"/><ellipse cx="334" cy="253" rx="8" ry="15" fill="#9bd4c8"/>
+<path d="M235 315q21-18 42 0l-21 23Z" fill="#c77f78"/>
+<path d="M256 338q-11 31-42 32m42-32q11 31 42 32" fill="none" stroke="#6b5551" stroke-width="8" stroke-linecap="round"/>
+<path d="m112 309-57-13m60 42-54 9m339-38 57-13m-60 42 54 9" fill="none" stroke="#b99c7b" stroke-width="7" stroke-linecap="round"/>
+<path d="M256 60v24" stroke="#91b8b1" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+<circle cx="256" cy="57" r="7" fill="#91b8b1"/>
 </svg>
